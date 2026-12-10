@@ -19,7 +19,7 @@ def run_experiment(dim, instances= range(1,26)):
             np.random.seed(10000*dim+100*fid+inst)
             problem= get_problem(fid, instance=inst, dimension=dim, problem_class=ProblemClass.BBOB)
             problem.attach_logger(log)
-            ES.studentnumber1_studentnumber_2_ES(problem)
+            ES.s5235766_studentnumber_2_ES(problem)
             problem.reset()
             problem.detach_logger()
         print(f"F{fid} {dim}D done", flush=True)
