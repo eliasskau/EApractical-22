@@ -10,7 +10,7 @@ dimension = 10
 # To make your results reproducible (not required by the assignment), you could set the random seed by
 # `np.random.seed(some integer, e.g., 42)`
 
-def s5235766_studentnumber2_ES(problem, mu=15, lam=100, sigma_type="individual", selection="comma"):
+def s5235766_s5198844_ES(problem, mu=15, lam=100, sigma_type="individual", selection="comma"):
     # hint: F18 and F19 are Boolean problems. Consider how to present bitstrings as real-valued vectors in ES
     # initial_pop = ... make sure you randomly create the first population
 
@@ -125,7 +125,7 @@ if __name__ == "__main__":
     # this how you run your algorithm with 20 repetitions/independent run
     F23, _logger = create_problem(23)
     for run in range(20): 
-        s5235766_studentnumber2_ES(F23)
+        s5235766_s5198844_ES(F23)
         F23.reset() # it is necessary to reset the problem after each independent run
     _logger.close() # after all runs, it is necessary to close the logger to make sure all data are written to the folder
 
