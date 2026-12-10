@@ -26,5 +26,6 @@ def run_experiment(dim, instances= range(1,26)):
     log.close
 
 if __name__ == "__main__":
-    pass
-
+    dims= [int(d) for d in sys.argv[1:]] or [2,5,20]
+    for dim in dims:
+        run_experiment(dim)
