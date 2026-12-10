@@ -7,7 +7,7 @@ def run_experiment(dim, instances= range(1,26)):
     ES.budget = 10000 * dim
 
     #log
-    log = logger.Analyze(
+    log = logger.Analyzer(
             root= "data",
             folder_name= f"run_{dim}D",
             algorithm_name ="ES",
@@ -23,7 +23,7 @@ def run_experiment(dim, instances= range(1,26)):
             problem.reset()
             problem.detach_logger()
         print(f"F{fid} {dim}D done", flush=True)
-    log.close
+    log.close()
 
 if __name__ == "__main__":
     dims= [int(d) for d in sys.argv[1:]] or [2,5,20]
