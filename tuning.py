@@ -13,6 +13,8 @@ budget = 100_000
 # To make your results reproducible (not required by the assignment), you could set the random seed by
 # `np.random.seed(some integer, e.g., 42)`
 
+SEED= 42
+
 # Hyperparameters to tune, e.g.
 hyperparameter_space = {
     "population_size": [50, 100, 200],
@@ -45,6 +47,7 @@ def tune_hyperparameters() -> List:
 
 
 if __name__ == "__main__":
+    np.random.seed(SEED)
     # Hyperparameter tuning to determine the best parameters for both problems
     population_size, mutation_rate, crossover_rate = tune_hyperparameters()
     print(population_size)
