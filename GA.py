@@ -37,7 +37,7 @@ def mutate(x, mutation_rate):
             x[j] = 1 - x[j]
     return x
 
-def studentnumber1_studentnumber2_GA(problem: ioh.problem.PBO, pop_size=20, tournament_size=3,
+def s5235766_s5198844_GA(problem: ioh.problem.PBO, pop_size=20, tournament_size=3,
                                      crossover_rate=0.8, mutation_rate=0.02, max_evals =5000) -> float:
     # initial_pop = ... make sure you randomly create the first population
     n = problem.meta_data.n_variables

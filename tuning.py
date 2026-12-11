@@ -1,7 +1,7 @@
 from typing import List
 
 import numpy as np
-from GA import studentnumber1_studentnumber2_GA
+from GA import s5235766_s5198844_GA
 from ioh import get_problem, ProblemClass
 # you need to install this package `ioh`. Please see documentations here:
 # https://iohprofiler.github.io/IOHexp/ and
@@ -58,7 +58,7 @@ def tune_hyperparameters() -> List:
                 # run ga on f18
                 F18.reset()
                 np.random.seed(42)
-                f_labs = studentnumber1_studentnumber2_GA(
+                f_labs = s5235766_s5198844_GA(
                     F18,
                     pop_size=pop_size,
                     tournament_size=3,
@@ -70,7 +70,7 @@ def tune_hyperparameters() -> List:
                 # run ga on f23
                 F23.reset()
                 np.random.seed(42)
-                f_nq = studentnumber1_studentnumber2_GA(
+                f_nq = s5235766_s5198844_GA(
                     F23,
                     pop_size=pop_size,
                     tournament_size=3,
@@ -117,7 +117,7 @@ def tune_hyperparameters() -> List:
         # run ga on f18
         F18.reset()
         np.random.seed(42)
-        f_labs = studentnumber1_studentnumber2_GA(
+        f_labs = s5235766_s5198844_GA(
             F18,
             pop_size=pop_size,
             tournament_size=3,
@@ -129,7 +129,7 @@ def tune_hyperparameters() -> List:
         # run ga on f23
         F23.reset()
         np.random.seed(42)
-        f_nq = studentnumber1_studentnumber2_GA(
+        f_nq = s5235766_s5198844_GA(
             F23,
             pop_size=pop_size,
             tournament_size=3,
