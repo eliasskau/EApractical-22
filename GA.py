@@ -37,8 +37,8 @@ def mutate(x, mutation_rate):
             x[j] = 1 - x[j]
     return x
 
-def s5235766_s5198844_GA(problem: ioh.problem.PBO, pop_size=20, tournament_size=3,
-                                     crossover_rate=0.8, mutation_rate=0.02, max_evals =5000) -> float:
+def s5235766_s5198844_GA(problem: ioh.problem.PBO, pop_size=50, tournament_size=3,
+                                     crossover_rate=0.5, mutation_rate=0.01, max_evals =5000) -> float:
     # initial_pop = ... make sure you randomly create the first population
     n = problem.meta_data.n_variables
     population = []
@@ -90,7 +90,7 @@ def create_problem(dimension: int, fid: int) -> Tuple[ioh.problem.PBO, ioh.logge
     # `root` indicates where the output files are stored.
     # `folder_name` is the name of the folder containing all output. You should compress the folder 'run' and upload it to IOHanalyzer.
     l = logger.Analyzer(
-        root="data",  # the working directory in which a folder named `folder_name` (the next argument) will be created to store data
+        root="data_GA",  # the working directory in which a folder named `folder_name` (the next argument) will be created to store data
         folder_name="run",  # the folder name to which the raw performance data will be stored
         algorithm_name="genetic_algorithm",  # name of your algorithm
         algorithm_info="Practical assignment of the EA course",
@@ -107,13 +107,13 @@ if __name__ == "__main__":
     # create the LABS problem and the data logger
     F18, _logger = create_problem(dimension=50, fid=18)
     for run in range(20): 
-        studentnumber1_studentnumber2_GA(F18)
+        s5235766_s5198844_GA(F18)
         F18.reset() # it is necessary to reset the problem after each independent run
     _logger.close() # after all runs, it is necessary to close the logger to make sure all data are written to the folder
 
     # create the N-Queens problem and the data logger
     F23, _logger = create_problem(dimension=49, fid=23)
     for run in range(20): 
-        studentnumber1_studentnumber2_GA(F23)
+        s5235766_s5198844_GA(F23)
         F23.reset()
     _logger.close()
