@@ -14,7 +14,7 @@ def run_experiment(dim, instances= range(1,26)):
             algorithm_info ="EA prac part 2" )
 
     # main experiment loop
-    for fid in range(1,3):
+    for fid in range(1,25):
         for inst in instances:
             np.random.seed(10000*dim+100*fid+inst)
             problem= get_problem(fid, instance=inst, dimension=dim, problem_class=ProblemClass.BBOB)
